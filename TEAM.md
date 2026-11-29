@@ -2,28 +2,40 @@
 
 The single place to see who owns what, by when, and what was decided. If it is not here or in an issue, it was not agreed.
 
-## Now (updated Nov 24)
+## Now (updated Sun Nov 29)
+
+**Most urgent (the pitch is Tue Dec 1, in class):**
+
+| Who | What is still missing | By |
+|---|---|---|
+| **Kira** | Slide 3 *How it works* (one diagram, models, 5 s target, false-positive rate by writer group) + backup A5 + script in the notes (40 s). Still a placeholder. | **Mon Nov 30, noon** |
+| **Harsh** | Slide 5 *Market and the ask* (amount, runway, use of funds, 3 milestones, unit economics) + backups A6, A7 + script (40 s). Still a placeholder. **Without the ask the pitch loses most of 20 points.** | **Mon Nov 30, noon** |
+| **Parth** | Slide 4, A8 and script are done. Only: add any new numbers to A1. | Mon Nov 30 |
+| **Mehul** | Slides 1 and 2 done; script for slides 1 and 2 (50 s); final deck check | Mon Nov 30 |
+| **Everyone** | Team rehearsal with a timer (time in the WhatsApp group) | **Mon Nov 30, evening** |
 
 **Individual work (do your own, do not share):**
 
-1. **Assignment 2, Submission 1, due Wed Nov 25, 11:59 PM ET (extended from Nov 24):** upload your own evaluation criteria PDF and your own dataset (the file the professor emailed you; you may improve your explanations, not the prompts or responses). There is nothing to split. Steps: [docs/ASSIGNMENT2.md](docs/ASSIGNMENT2.md). Track on #41.
-2. **Assignment 2, Submission 2 (risk plan), due Wed Dec 2:** the professor answered (Nov 24): a team **may** write one risk plan together (one document), but **each person must upload it to Canvas themselves** ([docs/COMMS.md](docs/COMMS.md)). **Our decision (Nov 25): each person writes and uploads their own plan**, so nobody shares their Assignment 2 work. Upload yours to Canvas by **Wed Dec 2, 11:59 PM ET**.
-3. **Lab 3: Metrics Dashboard Challenge, due Mon Nov 30, 11:59 PM ET (extended from Nov 24):** do the 40 steps in the course app (new access code issued Nov 23), then email the professor **and all the TAs** for your dataset. There is nothing to upload on Canvas (it is marked not graded), but the challenge is required. Comment "done" on #42.
+1. **Lab 3, due Mon Nov 30, 11:59 PM ET:** do the 40 steps in the course app, then email the professor **and all the TAs** for your dataset. Nothing to upload on Canvas. **If your access code says "not valid":** the code is personal and is not your app login password. Email the professor and TAs for a new code now (Mehul had the same problem and got a new code from her). Comment "done" on #42.
+2. **Assignment 2, Submission 2 (risk plan), due Wed Dec 2, 11:59 PM ET:** each person writes and uploads **their own** plan (team decision Nov 25; the professor allows a team plan, but each person must upload). Steps: [docs/ASSIGNMENT2.md](docs/ASSIGNMENT2.md), #41.
+3. Assignment 2, Submission 1 (closed Nov 25).
 
-**Team work (assigned on GitHub):**
+**Team work:**
 
-4. **Funding pitch, live in class Tue Dec 1 (new instructions, Nov 24):** a **3-minute live pitch** where everyone speaks, with **at most 5 main slides** plus an appendix. The deck is submitted as a **PDF by Fri Dec 4**. **No recordings any more.** Shared Google Slides deck (link in the company Google Chat and WhatsApp, not here). Your slide, backup slides and sources by **Sat Nov 28**. Steps: [docs/FINAL_PROJECT.md](docs/FINAL_PROJECT.md).
-5. **Metrics dashboard poster (from Lab 3):** one panel each by **Wed Dec 2**; Mehul assembles and submits by **Fri Dec 4**. Steps: [docs/POSTER.md](docs/POSTER.md).
+4. **Funding pitch, live Tue Dec 1:** 3 minutes, everyone speaks, at most 5 main slides plus an appendix; the deck is submitted as a PDF by Fri Dec 4. Shared Google Slides deck (link in the company Google Chat and WhatsApp, not here). Steps: [docs/FINAL_PROJECT.md](docs/FINAL_PROJECT.md).
+5. **Metrics dashboard poster:** one panel each by **Wed Dec 2**; Mehul assembles and submits by Fri Dec 4. Steps: [docs/POSTER.md](docs/POSTER.md).
 6. **In class:** investor feedback form (Tue Dec 1, #38); merger or acquisition decision and peer review (Thu Dec 3, #39, #40).
+
+**Waiting on the professor:** where to submit the deck PDF and the poster (the Final Project assignment on Canvas has no upload yet). Mehul asked her on Nov 25.
 
 ### Pitch blocks
 
-| Block (role) | Main slide | Backup slides | Live time | Issue | Owner | Status (Nov 24) |
+| Block (role) | Main slide | Backup slides | Live time | Issue | Owner | Status (Nov 29) |
 |---|---|---|---|---|---|---|
-| product (product lead) | 1 and 2 | problem and product detail | 50 s | #35 | Mehul | slides rebuilt for the 5-slide limit |
-| tech (technical lead) | 3 How it works | A5 | 40 s | #32 | Kira | not started |
-| risk (risk and compliance lead) | 4 Safety, fairness and compliance | A8 | 40 s | #33 | Parth | slide and script filled; needs rules, title, sources |
-| market (finance and strategy lead) | 5 Market and the ask | A6, A7 | 40 s | #31 | Harsh | not started |
+| product (product lead) | 1 and 2 | problem and product detail | 50 s | #35 | Mehul | slides done; script to write |
+| tech (technical lead) | 3 How it works | A5 | 40 s | #32 | Kira | **not started (placeholder)** |
+| risk (risk and compliance lead) | 4 Safety, fairness and compliance | A8 (2 slides) | 40 s | #33 | Parth | **done** (title, rules, script) |
+| market (finance and strategy lead) | 5 Market and the ask | A6, A7 | 40 s | #31 | Harsh | **not started (placeholder)** |
 
 Everyone adds their numbers' sources to appendix slide A1, and any AI tool use to A2.
 
