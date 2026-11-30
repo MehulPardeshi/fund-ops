@@ -2,42 +2,40 @@
 
 The single place to see who owns what, by when, and what was decided. If it is not here or in an issue, it was not agreed.
 
-## Now (updated Sun Nov 29)
+## Now (updated Mon Nov 30)
 
-**Most urgent (the pitch is Tue Dec 1, in class):**
+**Pitch: Tue Dec 1, 2:00 PM, HBH 1206.** All teams present in team-number order, so as Team 2 we go near the start. Be there by 1:50 PM. Details: [docs/FINAL_PROJECT.md](docs/FINAL_PROJECT.md#pitch-day-tue-dec-1).
 
-| Who | What is still missing | By |
+**Rehearsal: tonight, Mon Nov 30, 8 PM.**
+
+| Who | Slide status (Nov 30) | Still to do before tomorrow |
 |---|---|---|
-| **Kira** | Slide 3 *How it works* (one diagram, models, 5 s target, false-positive rate by writer group) + backup A5 + script in the notes (40 s). Still a placeholder. | **Mon Nov 30, noon** |
-| **Harsh** | Slide 5 *Market and the ask* (amount, runway, use of funds, 3 milestones, unit economics) + backups A6, A7 + script (40 s). Still a placeholder. **Without the ask the pitch loses most of 20 points.** | **Mon Nov 30, noon** |
-| **Parth** | Slide 4, A8 and script are done. Only: add any new numbers to A1. | Mon Nov 30 |
-| **Mehul** | Slides 1 and 2 done; script for slides 1 and 2 (50 s); final deck check | Mon Nov 30 |
-| **Everyone** | Team rehearsal with a timer (time in the WhatsApp group) | **Mon Nov 30, evening** |
+| Mehul | Slides 1 and 2 done | Write and time his script (50 s); export a PDF backup |
+| Kira | **Slide 3 and A5 done** | Add the slide 3 numbers to A1 (1.7%, 30%, threshold 0.5, 5 s P95, 3 s); turn the draft script into her own words and time it (40 s) |
+| Parth | **Slide 4, A8 (2 slides) and script done** | Time the script (40 s) |
+| Harsh | **Slide 5, A6, A7 and script done** | Time the script (40 s); be ready for "why $0.032 per scan when the case target is under $0.02?" |
+| Everyone | | Rehearse twice with a timer tonight; prepare answers to the investor questions for your slide |
 
 **Individual work (do your own, do not share):**
 
-1. **Lab 3, due Mon Nov 30, 11:59 PM ET:** do the 40 steps in the course app, then email the professor **and all the TAs** for your dataset. Nothing to upload on Canvas. **If your access code says "not valid":** the code is personal and is not your app login password. Email the professor and TAs for a new code now (Mehul had the same problem and got a new code from her). Comment "done" on #42.
-2. **Assignment 2, Submission 2 (risk plan), due Wed Dec 2, 11:59 PM ET:** each person writes and uploads **their own** plan (team decision Nov 25; the professor allows a team plan, but each person must upload). Steps: [docs/ASSIGNMENT2.md](docs/ASSIGNMENT2.md), #41.
-3. Assignment 2, Submission 1 (closed Nov 25).
+1. **Assignment 2, Submission 2 (risk plan), due Wed Dec 2, 11:59 PM ET:** each of us writes our own. **Professor (Nov 30): individual plans are emailed to her** (not submitted on Canvas). Steps: [docs/ASSIGNMENT2.md](docs/ASSIGNMENT2.md), #41.
+2. **Lab 3, due tonight Mon Nov 30, 11:59 PM ET:** finish the 40 steps (the server timestamp counts), then email the professor and all TAs for your dataset. If the code says "not valid", email her for a new personal code. #42.
 
 **Team work:**
 
-4. **Funding pitch, live Tue Dec 1:** 3 minutes, everyone speaks, at most 5 main slides plus an appendix; the deck is submitted as a PDF by Fri Dec 4. Shared Google Slides deck (link in the company Google Chat and WhatsApp, not here). Steps: [docs/FINAL_PROJECT.md](docs/FINAL_PROJECT.md).
-5. **Metrics dashboard poster:** one panel each by **Wed Dec 2**; Mehul assembles and submits by Fri Dec 4. Steps: [docs/POSTER.md](docs/POSTER.md).
-6. **In class:** investor feedback form (Tue Dec 1, #38); merger or acquisition decision and peer review (Thu Dec 3, #39, #40).
-
-**Waiting on the professor:** where to submit the deck PDF and the poster (the Final Project assignment on Canvas has no upload yet). Mehul asked her on Nov 25.
+3. **Pitch** (above) and the **Investor Funding form** during the other pitches (#38).
+4. **Poster:** one panel each by **Wed Dec 2**; Mehul assembles. Steps: [docs/POSTER.md](docs/POSTER.md).
+5. **Thu Dec 3:** merge / acquire / solo decision (one slide, 1-minute talk) and the feedback form (#39, #40).
+6. **Fri Dec 4:** Mehul uploads the deck PDF (and the poster) to the **Final Project** group submission on Canvas.
 
 ### Pitch blocks
 
-| Block (role) | Main slide | Backup slides | Live time | Issue | Owner | Status (Nov 29) |
+| Block (role) | Main slide | Backup slides | Live time | Issue | Owner | Status (Nov 30) |
 |---|---|---|---|---|---|---|
 | product (product lead) | 1 and 2 | problem and product detail | 50 s | #35 | Mehul | slides done; script to write |
-| tech (technical lead) | 3 How it works | A5 | 40 s | #32 | Kira | **not started (placeholder)** |
-| risk (risk and compliance lead) | 4 Safety, fairness and compliance | A8 (2 slides) | 40 s | #33 | Parth | **done** (title, rules, script) |
-| market (finance and strategy lead) | 5 Market and the ask | A6, A7 | 40 s | #31 | Harsh | **not started (placeholder)** |
-
-Everyone adds their numbers' sources to appendix slide A1, and any AI tool use to A2.
+| tech (technical lead) | 3 How it works | A5 | 40 s | #32 | Kira | done; A1 rows and final script |
+| risk (risk and compliance lead) | 4 Safety, fairness and compliance | A8 (2 slides) | 40 s | #33 | Parth | done |
+| market (finance and strategy lead) | 5 Market and the ask ($450K pre-seed) | A6, A7 | 40 s | #31 | Harsh | done |
 
 ### Poster panels
 

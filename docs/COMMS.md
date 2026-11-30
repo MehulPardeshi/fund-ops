@@ -61,7 +61,9 @@ Team decision (Nov 21): even though the FAQ allows strategizing with other stude
 - Mehul is asking the professor (cc TAs) to confirm. Until she answers, everyone prepares their own risk plan (due Wed Dec 2).
 - **Answer (Nov 24, 10:49 PM):** "You may create one risk disclosure plan as a team, e.g. one document", and "each person needs to individually upload the document to Canvas."
 
-## Open question (Nov 25): where do we submit the deck PDF and the poster?
+## Answered (Nov 30): where do we submit the deck PDF and the poster? Can we each write our own risk plan?
 
 - The Final Presentation Instructions say to submit the deck as a PDF by Fri Dec 4, and the Lab 3 app says to upload the team poster to Canvas, but the "Final Project" assignment on Canvas has no upload option (checked Nov 25 and Nov 29).
-- Mehul emailed the professor on Nov 25 (same thread as the risk plan question), also asking whether one person submits for the team. No answer yet (Nov 29).
+- Mehul emailed the professor on Nov 25 (same thread as the risk plan question), also asking whether one person submits for the team.
+- **Answer (Nov 30, 5:36 PM):** (1) "Yes, technically, you may write your own risk disclosure plan. Please email me the plan versus submit via Canvas in that case." (2) The Final Project page on Canvas now accepts file uploads; "It's a group submission."
+- **Announcement (Nov 29):** all teams present on **Tuesday Dec 1**, in ascending order of Canvas Final Team Number. Data requests sent after last Wednesday 5 PM are answered on Monday; finishing a challenge before the deadline (server timestamp) is enough.

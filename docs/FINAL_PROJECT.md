@@ -16,6 +16,20 @@ Sources: the professor's **Final Presentation Instructions** (Canvas announcemen
 
 **No audio or video recordings are needed any more.** The pitch is live.
 
+## Pitch day: Tue Dec 1
+
+- **When and where:** in class, **2:00 to 3:20 PM, Hamburg Hall (HBH) 1206** (section B2).
+- **Order:** ascending Canvas Final Team Number, and all teams present that day. We are **Team 2, so we present near the start**. Be in the room by **1:50 PM**.
+- **Format:** 3-minute live pitch, then investor questions. Order of speakers: Mehul (slides 1 and 2, 50 s), Kira (slide 3, 40 s), Parth (slide 4, 40 s), Harsh (slide 5, 40 s, ends with the ask).
+- **During other teams' pitches:** each of us fills in the **Investor Funding Google Form** (link posted on the day, #38).
+- **Bring:** a laptop with the deck open in Google Slides **and** a downloaded PDF copy in case the Wi-Fi fails.
+- **Thu Dec 3:** the Merge / Acquire / Solo decision form and the feedback form (links on the day, #39, #40).
+
+## Submitting the deck (Fri Dec 4)
+
+- Canvas assignment **"Final Project"** now accepts uploads (Nov 30). **It is a group submission: one person uploads for the team** (Mehul). Due **Fri Dec 4, 11:59 PM ET**; re-uploads are allowed until then.
+- Upload the deck as a **PDF** (and the team poster in the same submission unless the professor says otherwise).
+
 ## What the professor grades (100 points)
 
 | Criterion | Points | Mainly on |

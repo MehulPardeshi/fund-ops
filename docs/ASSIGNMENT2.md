@@ -40,7 +40,7 @@ Grading: 30% of the course. Criteria 5, challenges 15, risk plan 10. Rubric: acc
 
 ## Submission 2: team or individual (answered Nov 24)
 
-The professor answered: a team may create **one risk disclosure plan together** (for example one document), and **each person must upload it to Canvas individually**. **Our decision (Nov 25): each person writes and uploads their own plan** (no shared Assignment 2 work). Upload it yourself by **Wed Dec 2, 11:59 PM ET**.
+The professor answered: a team may create **one risk disclosure plan together** (for example one document), and **each person must upload it to Canvas individually**. **Our decision (Nov 25): each person writes their own plan** (no shared Assignment 2 work). **Professor, Nov 30: an individual plan is emailed to her** (skingsle@andrew.cmu.edu) instead of submitted on Canvas. Email yours by **Wed Dec 2, 11:59 PM ET** (uploading it to Canvas as well does no harm).
 
 ## Optional and related
 

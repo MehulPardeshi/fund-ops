@@ -5,9 +5,9 @@
 | # | Deliverable | Who | Due | Status |
 |---|---|---|---|---|
 | 1 | Assignment 2 Submission 1: evaluation criteria PDF and red-team dataset | each person (individual) | **Wed Nov 25** (extended Nov 24) | Mehul submitted Nov 23 (#41) |
-| 2 | Assignment 2 Submission 2: risk disclosure and management plan PDF | each person, own plan (team decision Nov 25; a team plan was allowed) | Wed Dec 2 | Mehul's plan ready to upload (#41) |
+| 2 | Assignment 2 Submission 2: risk disclosure and management plan PDF | each person, own plan, **emailed to the professor** (her rule for individual plans, Nov 30) | Wed Dec 2 | Mehul: uploaded to Canvas Nov 29, emailing it Nov 30 (#41) |
 | 3 | Lab 3 Metrics Dashboard Challenge | each person (individual) | **Mon Nov 30** (extended Nov 24) | Mehul done Nov 23 (#42) |
-| 4 | Funding pitch: live 3-minute pitch (Tue Dec 1) and a 5-slide deck plus appendix, submitted as PDF (Fri Dec 4) | team, four blocks (#34) | Tue Dec 1 / Fri Dec 4 | deck restructured to 5 slides Nov 24; product slides done, risk slide filled; tech and market due Sat Nov 28; no recordings (pitch is live) |
+| 4 | Funding pitch: live 3-minute pitch (Tue Dec 1) and a 5-slide deck plus appendix, submitted as PDF (Fri Dec 4) | team, four blocks (#34) | Tue Dec 1 / Fri Dec 4 | all five slides and backups filled (Nov 30); rehearsal Mon Nov 30, 8 PM; pitch Tue Dec 1, 2:00 PM, HBH 1206; deck PDF uploaded to the Final Project group submission on Canvas by Fri Dec 4 |
 | 5 | Investor feedback form | each person | Tue Dec 1, in class | (#38) |
 | 6 | Merger or acquisition decision: slide, 1 minute presentation, Google Form | team | Thu Dec 3 | (#39) |
 | 7 | Peer review form | each person | Thu Dec 3, in class | (#40) |
