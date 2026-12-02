@@ -67,3 +67,11 @@ Team decision (Nov 21): even though the FAQ allows strategizing with other stude
 - Mehul emailed the professor on Nov 25 (same thread as the risk plan question), also asking whether one person submits for the team.
 - **Answer (Nov 30, 5:36 PM):** (1) "Yes, technically, you may write your own risk disclosure plan. Please email me the plan versus submit via Canvas in that case." (2) The Final Project page on Canvas now accepts file uploads; "It's a group submission."
 - **Announcement (Nov 29):** all teams present on **Tuesday Dec 1**, in ascending order of Canvas Final Team Number. Data requests sent after last Wednesday 5 PM are answered on Monday; finishing a challenge before the deadline (server timestamp) is enough.
+
+## Dec 1 and 2: changes from the professor
+
+- **Dec 1:** teams presented to one other team instead of the whole class. Each person fills in the peer evaluation form by Fri Dec 4, 11:59 PM ET.
+- **Dec 1:** the merge / acquire / solo decision and its peer review are cancelled. A decision is optional and would go in the "final project memo". Thursday's class is optional.
+- **Dec 1:** she confirmed Mehul's individual risk plan was received (email and Canvas).
+- **Dec 2 (checked on Canvas):** Submission #2 has no group attached; Final Project does.
+- **Open:** does the Final Project upload need only the deck PDF, or also the Lab 3 poster and a memo?

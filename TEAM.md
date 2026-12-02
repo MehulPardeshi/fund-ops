@@ -2,40 +2,24 @@
 
 The single place to see who owns what, by when, and what was decided. If it is not here or in an issue, it was not agreed.
 
-## Now (updated Mon Nov 30)
+## Now (updated Wed Dec 2)
 
-**Pitch: Tue Dec 1, 2:00 PM, HBH 1206.** All teams present in team-number order, so as Team 2 we go near the start. Be there by 1:50 PM. Details: [docs/FINAL_PROJECT.md](docs/FINAL_PROJECT.md#pitch-day-tue-dec-1).
+**Tonight, 11:59 PM ET: Assignment 2, Submission 2 (risk plan).** Canvas closes then. The page says "group submission", but the assignment has no group attached on Canvas, so **one person's upload does not count for the others. Everyone must submit.**
 
-**Rehearsal: tonight, Mon Nov 30, 8 PM.**
+- **Your own plan (our Nov 25 decision):** email it to the professor (her Nov 30 rule) **and** upload it to Canvas. Mehul did both and she confirmed on Dec 1 that it was received.
+- **One shared plan** is also allowed by the professor (Nov 24); each person still uploads it.
 
-| Who | Slide status (Nov 30) | Still to do before tomorrow |
+**By Fri Dec 4, 11:59 PM ET:**
+
+| What | Who | Status |
 |---|---|---|
-| Mehul | Slides 1 and 2 done | Write and time his script (50 s); export a PDF backup |
-| Kira | **Slide 3 and A5 done** | Add the slide 3 numbers to A1 (1.7%, 30%, threshold 0.5, 5 s P95, 3 s); turn the draft script into her own words and time it (40 s) |
-| Parth | **Slide 4, A8 (2 slides) and script done** | Time the script (40 s) |
-| Harsh | **Slide 5, A6, A7 and script done** | Time the script (40 s); be ready for "why $0.032 per scan when the case target is under $0.02?" |
-| Everyone | | Rehearse twice with a timer tonight; prepare answers to the investor questions for your slide |
+| **Final Project** on Canvas (a real group submission): deck as PDF, 15 slides | Mehul uploads once for the team | Deck ready; not uploaded yet |
+| **Peer evaluation form** for the team we watched (link on the Canvas Final Project page) | Each person | Comment "submitted" on #38 |
+| **Poster** (asked for by the Lab 3 app, not mentioned on the Final Project page) | Kira #44 and Parth #46: panels still needed; Mehul #43 and assembly | Harsh's panel (#45) is done. Being confirmed with the professor |
 
-**Individual work (do your own, do not share):**
+**Done:** pitch (Tue Dec 1).
 
-1. **Assignment 2, Submission 2 (risk plan), due Wed Dec 2, 11:59 PM ET:** each of us writes our own. **Professor (Nov 30): individual plans are emailed to her** (not submitted on Canvas). Steps: [docs/ASSIGNMENT2.md](docs/ASSIGNMENT2.md), #41.
-2. **Lab 3, due tonight Mon Nov 30, 11:59 PM ET:** finish the 40 steps (the server timestamp counts), then email the professor and all TAs for your dataset. If the code says "not valid", email her for a new personal code. #42.
-
-**Team work:**
-
-3. **Pitch** (above) and the **Investor Funding form** during the other pitches (#38).
-4. **Poster:** one panel each by **Wed Dec 2**; Mehul assembles. Steps: [docs/POSTER.md](docs/POSTER.md).
-5. **Thu Dec 3:** merge / acquire / solo decision (one slide, 1-minute talk) and the feedback form (#39, #40).
-6. **Fri Dec 4:** Mehul uploads the deck PDF (and the poster) to the **Final Project** group submission on Canvas.
-
-### Pitch blocks
-
-| Block (role) | Main slide | Backup slides | Live time | Issue | Owner | Status (Nov 30) |
-|---|---|---|---|---|---|---|
-| product (product lead) | 1 and 2 | problem and product detail | 50 s | #35 | Mehul | slides done; script to write |
-| tech (technical lead) | 3 How it works | A5 | 40 s | #32 | Kira | done; A1 rows and final script |
-| risk (risk and compliance lead) | 4 Safety, fairness and compliance | A8 (2 slides) | 40 s | #33 | Parth | done |
-| market (finance and strategy lead) | 5 Market and the ask ($450K pre-seed) | A6, A7 | 40 s | #31 | Harsh | done |
+**Cancelled by the professor (Dec 1):** the merge / acquire / solo decision and its peer review. Thursday's class is optional. If we make a decision anyway, it goes in a "final project memo"; whether a memo is required is being confirmed.
 
 ### Poster panels
 
@@ -63,8 +47,8 @@ The issue assignees are the real record.
 | Mon Nov 30 | Lab 3 due (individual, extended); team rehearsal with a timer (online, time to be agreed); deck final |
 | Tue Dec 1 | Live 3-minute pitch and investor feedback (in class) |
 | Wed Dec 2 | Assignment 2 Submission 2 (risk plan); poster panels done |
-| Thu Dec 3 | Merger or acquisition decision and peer review (in class); Mehul assembles the poster |
-| Fri Dec 4 | Deck as PDF and poster due on Canvas (Mehul submits) |
+| Thu Dec 3 | Class is optional (merger decision and its peer review cancelled Dec 1); Mehul assembles the poster |
+| Fri Dec 4 | Deck as PDF due on Canvas (Mehul submits for the team); peer evaluation form (each person); poster if required |
 
 ## Blocks (Assignment 1, submitted Nov 15)
 
