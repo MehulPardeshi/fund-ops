@@ -13,13 +13,13 @@ The single place to see who owns what, by when, and what was decided. If it is n
 
 | What | Who | Status |
 |---|---|---|
-| **Final Project** on Canvas (a real group submission): deck as PDF, 15 slides | Mehul uploads once for the team | Deck ready; not uploaded yet |
+| **Final Project** on Canvas (a real group submission): deck PDF (16 slides) and metrics poster PDF | Mehul, once for the team | **Submitted Dec 2, 7:46 PM ET** |
 | **Peer evaluation form** for the team we watched (link on the Canvas Final Project page) | Each person | Comment "submitted" on #38 |
-| **Poster** (asked for by the Lab 3 app, not mentioned on the Final Project page) | Kira #44 and Parth #46: panels still needed; Mehul #43 and assembly | Harsh's panel (#45) is done. Being confirmed with the professor |
+| **Poster** (asked for by the Lab 3 app) | Mehul assembled it | Submitted with the deck. Kira and Parth: check your panel (#44, #46); re-uploads are possible until the deadline |
 
 **Done:** pitch (Tue Dec 1).
 
-**Cancelled by the professor (Dec 1):** the merge / acquire / solo decision and its peer review. Thursday's class is optional. If we make a decision anyway, it goes in a "final project memo"; whether a memo is required is being confirmed.
+**Cancelled by the professor (Dec 1):** the merge / acquire / solo decision and its peer review. Thursday's class is optional. If we make a decision anyway, it goes in a "final project memo". We are not making one, so no memo was submitted.
 
 ### Poster panels
 

@@ -1,6 +1,6 @@
 # Final project (team)
 
-> **Update Dec 2:** the pitch is done. The merger decision, its form and its peer review were **cancelled** on Dec 1, and the investor form was replaced by a **peer evaluation form** (each person, by Fri Dec 4). Still due: the deck PDF on Canvas. The rest of this page is the original plan; current status is in [TEAM.md](../TEAM.md).
+> **Update Dec 2:** the pitch is done. The merger decision, its form and its peer review were **cancelled** on Dec 1, and the investor form was replaced by a **peer evaluation form** (each person, by Fri Dec 4). The deck (16 slides) and poster PDFs were **submitted on Canvas on Dec 2**. The rest of this page is the original plan; current status is in [TEAM.md](../TEAM.md).
 
 Sources: the professor's **Final Presentation Instructions** (Canvas announcement, Tue Nov 24; the PDF is on Canvas, not in this repo), our case PDF (`AI_Case_Company_B1.pdf`, "Final Project: In-class Presentation and Activities") and her emails (Nov 19 and 20). The Nov 24 instructions replace our earlier plan of a recorded video.
 

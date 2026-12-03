@@ -7,12 +7,12 @@
 | 1 | Assignment 2 Submission 1: evaluation criteria PDF and red-team dataset | each person (individual) | **Wed Nov 25** (extended Nov 24) | Mehul submitted Nov 23 (#41) |
 | 2 | Assignment 2 Submission 2: risk disclosure and management plan PDF | each person, own plan, **emailed to the professor** (her rule for individual plans, Nov 30) | Wed Dec 2 | Mehul: done, the professor confirmed Dec 1. Everyone else: submit by 11:59 PM tonight (#41) |
 | 3 | Lab 3 Metrics Dashboard Challenge | each person (individual) | **Mon Nov 30** (extended Nov 24) | Mehul done Nov 23 (#42) |
-| 4 | Funding pitch: live 3-minute pitch (Tue Dec 1) and a 5-slide deck plus appendix, submitted as PDF (Fri Dec 4) | team, four blocks (#34) | Tue Dec 1 / Fri Dec 4 | all five slides and backups filled (Nov 30); rehearsal Mon Nov 30, 8 PM; pitch Tue Dec 1, 2:00 PM, HBH 1206; deck PDF uploaded to the Final Project group submission on Canvas by Fri Dec 4 |
+| 4 | Funding pitch: live 3-minute pitch (Tue Dec 1) and a 5-slide deck plus appendix, submitted as PDF (Fri Dec 4) | team, four blocks (#34) | Tue Dec 1 / Fri Dec 4 | all five slides and backups filled (Nov 30); pitch given Dec 1; deck PDF submitted Dec 2 |
 | 5 | Peer evaluation form (replaced the investor form) | each person | Fri Dec 4 | (#38) |
 | 6 | Merger or acquisition decision | team | cancelled Dec 1 | optional (#39 closed) |
 | 7 | Peer review of merger decisions | each person | cancelled Dec 1 | (#40 closed) |
-| 8 | Final project submission: deck PDF, uploaded once for the team | Mehul | Fri Dec 4 | deck ready; poster and memo being confirmed |
-| 9 | Metrics dashboard poster (from Lab 3) | team, four panels (#43 to #46) | Fri Dec 4 (assumed) | assigned Nov 23; panels due Wed Dec 2 |
+| 8 | Final project submission: deck PDF, uploaded once for the team | Mehul | Fri Dec 4 | **submitted Dec 2** (16-slide deck and poster) |
+| 9 | Metrics dashboard poster (from Lab 3) | team, four panels (#43 to #46) | Fri Dec 4 (assumed) | **submitted Dec 2** with the deck |
 
 Details: [docs/ASSIGNMENT2.md](docs/ASSIGNMENT2.md) and [docs/FINAL_PROJECT.md](docs/FINAL_PROJECT.md).
 
